@@ -44,7 +44,7 @@
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | 🎵 **[SoundScope](https://github.com/marcdonatomeri/soundscope)** | Recomendador musical con K-Means clustering y Google Gemini AI sobre métricas de Spotify. | Python · Flask · scikit-learn · Gemini |
-| 📊 **[Análisis de demanda de lenguajes](https://github.com/marcdonatomeri/PROYECTO)** | Web scraping y análisis: popularidad (TIOBE) vs. demanda laboral (Adzuna) vs. GitHub. | Python · BeautifulSoup · pandas |
+| 📊 **[Análisis de demanda de lenguajes](https://github.com/marcdonatomeri/analisis-demanda-lenguajes)** | Web scraping y análisis: popularidad (TIOBE) vs. demanda laboral (Adzuna) vs. GitHub. | Python · BeautifulSoup · pandas |
 | 🛒 **[Tickets de Mercadona](https://github.com/marcdonatomeri/tratamiento-datos-mercadona)** | Extracción y análisis de datos de tickets de compra en PDF. | R · pdftools · ggplot2 |
 
 ---
