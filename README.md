@@ -1,12 +1,12 @@
-<h1 align="center">👋 ¡Hola! Soy Marc Donato Merí</h1>
+<h1 align="center">Marc Donato Merí</h1>
 
 <p align="center">
-  <b>Estudiante de Ciencia de Datos en la UPV</b> 🎓<br>
-  Apasionado por el <b>Machine Learning</b>, la <b>Inteligencia Artificial</b> y todo lo que se pueda aprender a partir de los datos. 📊🤖
+  <b>Estudiante de Ciencia de Datos en la Universitat Politècnica de València</b><br>
+  Convierto datos en bruto en respuestas: del scraping y la limpieza al modelo y la visualización.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marc-donato-merí-1004a1418">
+  <a href="https://www.linkedin.com/in/marc-donato-mer%C3%AD-1004a1418">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:marcdonatomeri@gmail.com">
@@ -14,48 +14,37 @@
   </a>
 </p>
 
----
+## 📌 Proyectos destacados
 
-### 🚀 Sobre mí
+### 🎵 [SoundScope](https://github.com/marcdonatomeri/soundscope)
+Recomendador musical que agrupa **18.153 canciones** por sus métricas de Spotify con K-Means y las muestra en un mapa interactivo. Si una canción no está en la base de datos, Google Gemini estima sus métricas.
 
-- 🔭 Estudiando **Ciencia de Datos** en la Universitat Politècnica de València (UPV).
-- 🌱 Aprendiendo y desarrollando proyectos de **Machine Learning** y **aplicaciones de IA**.
-- 💡 Me interesa convertir datos en bruto en información útil: scraping, limpieza, modelado y visualización.
-- 📫 ¿Hablamos? Escríbeme por [LinkedIn](https://www.linkedin.com/in/marc-donato-merí-1004a1418) o [email](mailto:marcdonatomeri@gmail.com).
+`Python` `Flask` `scikit-learn` `Plotly` `Gemini` `Spotify API`
 
----
+### 🌐 [IPs maliciosas en la zona ARIN](https://github.com/marcdonatomeri/analisis-ips-maliciosas-arin)
+Proyecto en equipo que cruza **más de 313.000 IPs** de reputación con 64.218 rangos IPv4 para comparar 2013 y 2019. La regresión con datos de la ITU da un R² inferior a 0,05: el desarrollo tecnológico de un país no explica por sí solo cuántas IPs maliciosas aloja.
 
-### 🛠️ Tecnologías y herramientas
+`MATLAB` `Regresión` `Mapas coropléticos` `VCDB`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+### 📊 [Demanda de lenguajes de programación](https://github.com/marcdonatomeri/analisis-demanda-lenguajes)
+Proyecto en equipo que compara la popularidad de 20 lenguajes en TIOBE con su actividad en GitHub y **15.525 ofertas de empleo** de Adzuna, para ver si los más populares son también los más demandados.
 
----
+`Python` `BeautifulSoup` `pandas` `matplotlib` `APIs REST`
 
-### 📌 Proyectos destacados
+### 🛒 [Tickets de Mercadona](https://github.com/marcdonatomeri/tratamiento-datos-mercadona)
+Extracción de datos de tickets de compra en PDF hasta obtener un dataset estructurado con **5.534 líneas de producto** de 295 tickets, listo para analizar hábitos de compra.
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| 🎵 **[SoundScope](https://github.com/marcdonatomeri/soundscope)** | Recomendador musical con K-Means clustering y Google Gemini AI sobre métricas de Spotify. | Python · Flask · scikit-learn · Gemini |
-| 📊 **[Análisis de demanda de lenguajes](https://github.com/marcdonatomeri/analisis-demanda-lenguajes)** | Web scraping y análisis: popularidad (TIOBE) vs. demanda laboral (Adzuna) vs. GitHub. | Python · BeautifulSoup · pandas |
-| 🛒 **[Tickets de Mercadona](https://github.com/marcdonatomeri/tratamiento-datos-mercadona)** | Extracción y análisis de datos de tickets de compra en PDF. | R · pdftools · ggplot2 |
+`R` `pdftools` `dplyr` `ggplot2`
 
----
+## 🛠️ Herramientas
 
-### 📈 Estadísticas de GitHub
+| | |
+|---|---|
+| **Lenguajes** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) |
+| **Datos y ML** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) |
+| **Visualización** | ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) ![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat) ![ggplot2](https://img.shields.io/badge/ggplot2-276DC3?style=flat) |
+| **Desarrollo** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) |
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marcdonatomeri&show_icons=true&theme=radical" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcdonatomeri&layout=compact&theme=radical" alt="Top Langs"/>
-</p>
+## 📫 Contacto
 
-<p align="center">
-  <i>"Los datos son el nuevo petróleo, pero solo valen algo cuando los refinas." ⛽➡️💎</i>
-</p>
+¿Quieres comentar algún proyecto o tienes una idea entre manos? Escríbeme por [LinkedIn](https://www.linkedin.com/in/marc-donato-mer%C3%AD-1004a1418) o por [email](mailto:marcdonatomeri@gmail.com).
